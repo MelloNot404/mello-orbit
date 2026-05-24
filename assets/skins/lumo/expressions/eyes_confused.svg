@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+  <!-- Confused: asymmetric eyes, one squinting -->
+  <ellipse cx="59" cy="75" rx="5" ry="8" fill="#0d1f2d"/>
+  <ellipse cx="59" cy="72.5" rx="2.5" ry="3" fill="#d0fff8" opacity="0.85"/>
+  <path d="M91 75 Q99 71 107 75" fill="none" stroke="#0d1f2d" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Uneven brows -->
+  <path d="M52 63 Q58 60 64 63" fill="none" stroke="#0d1f2d" stroke-width="2.2" stroke-linecap="round" opacity="0.5"/>
+  <path d="M93 62 Q100 66 107 62" fill="none" stroke="#0d1f2d" stroke-width="2.2" stroke-linecap="round" opacity="0.5"/>
+</svg>

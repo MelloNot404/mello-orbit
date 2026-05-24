@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+  <!-- Sleepy droopy eyes -->
+  <path d="M53 75 Q60 78 67 75" fill="none" stroke="#0d1f2d" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M93 75 Q100 78 107 75" fill="none" stroke="#0d1f2d" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Half-visible pupil -->
+  <ellipse cx="60" cy="76.5" rx="3" ry="2.5" fill="#0d1f2d" opacity="0.6"/>
+  <ellipse cx="100" cy="76.5" rx="3" ry="2.5" fill="#0d1f2d" opacity="0.6"/>
+</svg>

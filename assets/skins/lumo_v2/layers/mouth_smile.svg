@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+  <!-- Warm smile - wider, open -->
+  <path d="M68 88 Q74 96 80 98 Q86 96 92 88" fill="none" stroke="#4a4850" stroke-width="2.6" stroke-linecap="round"/>
+  <!-- Inner mouth shadow -->
+  <path d="M71 90 Q80 97 89 90 Q80 95 71 90" fill="#3a3848" opacity="0.25"/>
+  <!-- Highlight -->
+  <path d="M73 89 Q80 93 87 89" fill="none" stroke="#d8d4d0" stroke-width="0.4" stroke-linecap="round" opacity="0.18"/>
+</svg>

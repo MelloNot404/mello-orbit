@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+  <defs>
+    <filter id="dragGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="1.6"/>
+    </filter>
+  </defs>
+  <!-- Motion lines - left side -->
+  <path d="M28 70 Q22 68 20 74" fill="none" stroke="#b8d8cc" stroke-width="2.2" opacity="0.32" stroke-linecap="round" filter="url(#dragGlow)"/>
+  <path d="M26 66 Q22 64 24 68" fill="none" stroke="#b8d8cc" stroke-width="1.5" opacity="0.2" stroke-linecap="round" filter="url(#dragGlow)"/>
+  <!-- Motion lines - right side -->
+  <path d="M132 70 Q138 68 140 74" fill="none" stroke="#b8d8cc" stroke-width="2.2" opacity="0.32" stroke-linecap="round" filter="url(#dragGlow)"/>
+  <path d="M134 66 Q138 64 136 68" fill="none" stroke="#b8d8cc" stroke-width="1.5" opacity="0.2" stroke-linecap="round" filter="url(#dragGlow)"/>
+  <!-- Speed dots -->
+  <circle cx="22" cy="78" r="1.2" fill="#b8d8cc" opacity="0.2"/>
+  <circle cx="138" cy="78" r="1.2" fill="#b8d8cc" opacity="0.2"/>
+</svg>

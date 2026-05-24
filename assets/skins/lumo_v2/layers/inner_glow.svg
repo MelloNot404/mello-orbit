@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+  <defs>
+    <radialGradient id="innerGlow" cx="50%" cy="44%" r="40%">
+      <stop offset="0%" stop-color="#f8f4f2" stop-opacity="0.50"/>
+      <stop offset="20%" stop-color="#f0ece8" stop-opacity="0.32"/>
+      <stop offset="45%" stop-color="#e4ded8" stop-opacity="0.10"/>
+      <stop offset="72%" stop-color="#d0c8c4" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#c0b8b4" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glowBlur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+  </defs>
+  <!-- Warm inner core glow -->
+  <circle cx="80" cy="68" r="46" fill="url(#innerGlow)" filter="url(#glowBlur)"/>
+  <!-- Secondary warm core -->
+  <ellipse cx="76" cy="60" rx="16" ry="12" fill="#faf8f6" opacity="0.10" filter="url(#glowBlur)"/>
+</svg>

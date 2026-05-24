@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+  <!-- Small O mouth - sleepy/drag -->
+  <ellipse cx="80" cy="92" rx="4.5" ry="4" fill="#3a3848" opacity="0.55"/>
+  <!-- Inner highlight -->
+  <ellipse cx="80" cy="91" rx="3" ry="2.5" fill="none" stroke="#d0ccc8" stroke-width="0.4" opacity="0.14"/>
+</svg>

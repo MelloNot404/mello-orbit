@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+  <!-- Blink: closed eyes - soft curved lines -->
+  <path d="M52 72 Q60 67 68 72" fill="none" stroke="#4a4850" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M92 72 Q100 67 108 72" fill="none" stroke="#4a4850" stroke-width="2.6" stroke-linecap="round"/>
+  <!-- Subtle lash hint -->
+  <path d="M53 73 Q60 71 67 73" fill="none" stroke="#6a6870" stroke-width="0.6" stroke-linecap="round" opacity="0.25"/>
+  <path d="M93 73 Q100 71 107 73" fill="none" stroke="#6a6870" stroke-width="0.6" stroke-linecap="round" opacity="0.25"/>
+</svg>

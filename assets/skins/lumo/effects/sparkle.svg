@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+  <defs>
+    <filter id="sparkleGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="1.8"/>
+    </filter>
+  </defs>
+  <!-- Star sparkle left -->
+  <path d="M36 44 L38 50 L44 52 L38 54 L36 60 L34 54 L28 52 L34 50 Z" fill="#d0fff8" opacity="0.7" filter="url(#sparkleGlow)"/>
+  <!-- Star sparkle right -->
+  <path d="M120 38 L121.5 43 L126 44.5 L121.5 46 L120 51 L118.5 46 L114 44.5 L118.5 43 Z" fill="#8ff0e0" opacity="0.55" filter="url(#sparkleGlow)"/>
+  <!-- Small dot sparkles -->
+  <circle cx="118" cy="108" r="2" fill="#d0fff8" opacity="0.5" filter="url(#sparkleGlow)"/>
+  <circle cx="42" cy="96" r="1.5" fill="#8ff0e0" opacity="0.4" filter="url(#sparkleGlow)"/>
+</svg>

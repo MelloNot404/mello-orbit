@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+  <defs>
+    <filter id="shadowBlurOuter" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+    <filter id="shadowBlurMid" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+    <filter id="shadowBlurInner" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="2"/>
+    </filter>
+  </defs>
+  <!-- Outer ambient shadow -->
+  <ellipse cx="80" cy="135" rx="38" ry="7.5" fill="#3a4248" opacity="0.18" filter="url(#shadowBlurOuter)"/>
+  <!-- Mid shadow -->
+  <ellipse cx="80" cy="134" rx="26" ry="5" fill="#3a4248" opacity="0.14" filter="url(#shadowBlurMid)"/>
+  <!-- Inner contact shadow -->
+  <ellipse cx="80" cy="133" rx="15" ry="3" fill="#3a4248" opacity="0.10" filter="url(#shadowBlurInner)"/>
+</svg>

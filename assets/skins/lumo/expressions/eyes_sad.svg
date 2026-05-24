@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+  <!-- Sad: droopy with extra highlight -->
+  <ellipse cx="60" cy="77" rx="5" ry="7.5" fill="#0d1f2d"/>
+  <ellipse cx="60" cy="76" rx="2.5" ry="2.8" fill="#d0fff8" opacity="0.55"/>
+  <circle cx="60" cy="74.5" r="1" fill="white" opacity="0.5"/>
+  <ellipse cx="100" cy="77" rx="5" ry="7.5" fill="#0d1f2d"/>
+  <ellipse cx="100" cy="76" rx="2.5" ry="2.8" fill="#d0fff8" opacity="0.55"/>
+  <circle cx="100" cy="74.5" r="1" fill="white" opacity="0.5"/>
+  <!-- Sad brows -->
+  <path d="M52 64 Q59 68 66 64" fill="none" stroke="#0d1f2d" stroke-width="2.2" stroke-linecap="round" opacity="0.55"/>
+  <path d="M94 64 Q101 68 108 64" fill="none" stroke="#0d1f2d" stroke-width="2.2" stroke-linecap="round" opacity="0.55"/>
+</svg>

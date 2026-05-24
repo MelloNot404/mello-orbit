@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+  <!-- Happy open mouth -->
+  <path d="M68 92 Q80 110 92 92 Q80 102 68 92" fill="#0d1f2d" opacity="0.92"/>
+  <!-- Tongue hint -->
+  <ellipse cx="80" cy="99" rx="8" ry="4" fill="#ff6b7a" opacity="0.45"/>
+  <path d="M71 93 Q80 100 89 93" fill="none" stroke="#d0fff8" stroke-width="0.6" stroke-linecap="round" opacity="0.3"/>
+</svg>

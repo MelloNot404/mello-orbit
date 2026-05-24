@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+  <defs>
+    <filter id="focusGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="2"/>
+    </filter>
+  </defs>
+  <!-- Outer tech ring -->
+  <circle cx="80" cy="72" r="54" fill="none" stroke="#4dd9c1" stroke-width="1.5" opacity="0.3" stroke-dasharray="8 6 3 6" filter="url(#focusGlow)"/>
+  <!-- Inner partial ring -->
+  <path d="M38 48 A56 46 0 0 1 122 48" fill="none" stroke="#8ff0e0" stroke-width="1.2" opacity="0.35" filter="url(#focusGlow)"/>
+  <!-- Corner brackets -->
+  <path d="M28 72 L34 72 M28 72 L28 78" fill="none" stroke="#8ff0e0" stroke-width="1.5" opacity="0.4" stroke-linecap="round"/>
+  <path d="M132 72 L126 72 M132 72 L132 78" fill="none" stroke="#8ff0e0" stroke-width="1.5" opacity="0.4" stroke-linecap="round"/>
+  <path d="M28 72 L34 72 M28 72 L28 66" fill="none" stroke="#8ff0e0" stroke-width="1.5" opacity="0.25" stroke-linecap="round"/>
+  <path d="M132 72 L126 72 M132 72 L132 66" fill="none" stroke="#8ff0e0" stroke-width="1.5" opacity="0.25" stroke-linecap="round"/>
+</svg>

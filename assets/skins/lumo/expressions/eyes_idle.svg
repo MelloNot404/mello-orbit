@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+  <defs>
+    <filter id="eyeGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="1.5"/>
+    </filter>
+  </defs>
+  <!-- Left eye -->
+  <ellipse cx="60" cy="74" rx="5.5" ry="8.5" fill="#0d1f2d"/>
+  <ellipse cx="60" cy="71" rx="2.8" ry="3.2" fill="#d0fff8" opacity="0.92"/>
+  <circle cx="60" cy="69.5" r="1.4" fill="white" opacity="0.9" filter="url(#eyeGlow)"/>
+  <!-- Right eye -->
+  <ellipse cx="100" cy="74" rx="5.5" ry="8.5" fill="#0d1f2d"/>
+  <ellipse cx="100" cy="71" rx="2.8" ry="3.2" fill="#d0fff8" opacity="0.92"/>
+  <circle cx="100" cy="69.5" r="1.4" fill="white" opacity="0.9" filter="url(#eyeGlow)"/>
+</svg>

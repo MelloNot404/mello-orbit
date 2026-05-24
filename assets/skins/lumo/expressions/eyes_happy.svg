@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+  <defs>
+    <filter id="eyeGlowH" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="1.2"/>
+    </filter>
+  </defs>
+  <!-- Happy arched eyes (^ ^) -->
+  <path d="M52 76 Q59 67 66 73" fill="none" stroke="#0d1f2d" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M94 73 Q101 67 108 76" fill="none" stroke="#0d1f2d" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Subtle eye glow underneath -->
+  <ellipse cx="59" cy="72" rx="5" ry="3" fill="#d0fff8" opacity="0.25" filter="url(#eyeGlowH)"/>
+  <ellipse cx="101" cy="72" rx="5" ry="3" fill="#d0fff8" opacity="0.25" filter="url(#eyeGlowH)"/>
+</svg>

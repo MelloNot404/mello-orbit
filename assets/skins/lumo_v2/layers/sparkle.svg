@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+  <defs>
+    <filter id="sparkGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2"/>
+    </filter>
+    <filter id="sparkGlowSmall" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="1.2"/>
+    </filter>
+  </defs>
+  <!-- Star sparkle - upper left -->
+  <path d="M36 42 L38 48 L44 50 L38 52 L36 58 L34 52 L28 50 L34 48 Z" fill="#f0f8f6" opacity="0.55" filter="url(#sparkGlow)"/>
+  <!-- Star sparkle - upper right -->
+  <path d="M118 36 L119.5 40 L123.5 41.5 L119.5 43 L118 47 L116.5 43 L112.5 41.5 L116.5 40 Z" fill="#e4f2ec" opacity="0.42" filter="url(#sparkGlowSmall)"/>
+  <!-- Tiny dot sparkles -->
+  <circle cx="112" cy="104" r="1.8" fill="#f0f8f6" opacity="0.4" filter="url(#sparkGlowSmall)"/>
+  <circle cx="46" cy="96" r="1.4" fill="#e4f2ec" opacity="0.32" filter="url(#sparkGlowSmall)"/>
+  <!-- Micro sparkle ring -->
+  <circle cx="40" cy="50" r="5" fill="none" stroke="#e4f2ec" stroke-width="0.5" opacity="0.18"/>
+  <circle cx="116" cy="44" r="4" fill="none" stroke="#e4f2ec" stroke-width="0.4" opacity="0.14"/>
+</svg>

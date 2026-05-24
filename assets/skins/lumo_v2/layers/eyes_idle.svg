@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+  <defs>
+    <filter id="catchGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="1.0"/>
+    </filter>
+    <linearGradient id="irisGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2a2840"/>
+      <stop offset="100%" stop-color="#1a1830"/>
+    </linearGradient>
+  </defs>
+  <!-- === Left Eye === -->
+  <!-- Soft eyelid crease -->
+  <path d="M50 63 Q60 59 70 63" fill="none" stroke="#8a8a90" stroke-width="1.2" stroke-linecap="round" opacity="0.28"/>
+  <!-- Eye shape: soft capsule -->
+  <rect x="52" y="66" width="16" height="14" rx="7" ry="7" fill="#fcfcfe" opacity="0.85"/>
+  <!-- Iris -->
+  <circle cx="60" cy="73" r="5.5" fill="url(#irisGrad)"/>
+  <!-- Pupil -->
+  <circle cx="60" cy="73" r="2.5" fill="#0e0c18"/>
+  <!-- Main catchlight -->
+  <ellipse cx="58" cy="71" rx="2.2" ry="1.6" fill="white" opacity="0.9" filter="url(#catchGlow)"/>
+  <!-- Secondary catchlight -->
+  <circle cx="62" cy="75" r="1" fill="white" opacity="0.45"/>
+  <!-- Eye outline -->
+  <rect x="52" y="66" width="16" height="14" rx="7" ry="7" fill="none" stroke="#3a3848" stroke-width="1.5" opacity="0.55"/>
+  <!-- Upper lash line -->
+  <path d="M53 70 Q60 66 67 70" fill="none" stroke="#3a3848" stroke-width="1.8" stroke-linecap="round" opacity="0.45"/>
+
+  <!-- === Right Eye === -->
+  <path d="M90 63 Q100 59 110 63" fill="none" stroke="#8a8a90" stroke-width="1.2" stroke-linecap="round" opacity="0.28"/>
+  <rect x="92" y="66" width="16" height="14" rx="7" ry="7" fill="#fcfcfe" opacity="0.85"/>
+  <circle cx="100" cy="73" r="5.5" fill="url(#irisGrad)"/>
+  <circle cx="100" cy="73" r="2.5" fill="#0e0c18"/>
+  <ellipse cx="98" cy="71" rx="2.2" ry="1.6" fill="white" opacity="0.9" filter="url(#catchGlow)"/>
+  <circle cx="102" cy="75" r="1" fill="white" opacity="0.45"/>
+  <rect x="92" y="66" width="16" height="14" rx="7" ry="7" fill="none" stroke="#3a3848" stroke-width="1.5" opacity="0.55"/>
+  <path d="M93 70 Q100 66 107 70" fill="none" stroke="#3a3848" stroke-width="1.8" stroke-linecap="round" opacity="0.45"/>
+</svg>

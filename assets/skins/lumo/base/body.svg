@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+  <defs>
+    <radialGradient id="bodyGrad" cx="36%" cy="30%" r="64%">
+      <stop offset="0%" stop-color="#5ce0c8"/>
+      <stop offset="18%" stop-color="#3db8a8"/>
+      <stop offset="42%" stop-color="#1a6b6b"/>
+      <stop offset="72%" stop-color="#0f3d4a"/>
+      <stop offset="100%" stop-color="#082530"/>
+    </radialGradient>
+    <radialGradient id="bodyHighlight" cx="28%" cy="20%" r="36%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.4"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bodyGlowInner" cx="50%" cy="50%" r="50%">
+      <stop offset="68%" stop-color="#4dd9c1" stop-opacity="0"/>
+      <stop offset="86%" stop-color="#4dd9c1" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#4dd9c1" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="specGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.5"/>
+    </filter>
+  </defs>
+  <!-- Main body -->
+  <circle cx="80" cy="72" r="44" fill="url(#bodyGrad)"/>
+  <!-- Rim light edge -->
+  <circle cx="80" cy="72" r="43.5" fill="none" stroke="#4dd9c1" stroke-width="1" opacity="0.18"/>
+  <!-- Inner glow ring -->
+  <circle cx="80" cy="72" r="42" fill="none" stroke="url(#bodyGlowInner)" stroke-width="3"/>
+  <!-- Main highlight -->
+  <ellipse cx="80" cy="72" rx="43" ry="43" fill="url(#bodyHighlight)"/>
+  <!-- Primary specular dot -->
+  <ellipse cx="64" cy="51" rx="9" ry="6.5" fill="white" opacity="0.3" filter="url(#specGlow)"/>
+  <!-- Secondary specular -->
+  <ellipse cx="58" cy="56" rx="3.5" ry="2.2" fill="white" opacity="0.18"/>
+</svg>

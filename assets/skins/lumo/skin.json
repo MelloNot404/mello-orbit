@@ -1,0 +1,97 @@
+{
+  "id": "lumo",
+  "name": "Mello",
+  "author": "MelloPet original design",
+  "scale": 1.0,
+  "layers": {
+    "base": {
+      "shadow": "base/shadow.svg",
+      "glow_ring": "base/glow_ring.svg",
+      "body": "base/body.svg"
+    },
+    "expressions": {
+      "eyes_idle": "expressions/eyes_idle.svg",
+      "eyes_blink": "expressions/eyes_blink.svg",
+      "eyes_happy": "expressions/eyes_happy.svg",
+      "eyes_excited": "expressions/eyes_excited.svg",
+      "eyes_thinking": "expressions/eyes_thinking.svg",
+      "eyes_confused": "expressions/eyes_confused.svg",
+      "eyes_sleepy": "expressions/eyes_sleepy.svg",
+      "eyes_focused": "expressions/eyes_focused.svg",
+      "eyes_drag": "expressions/eyes_drag.svg",
+      "eyes_shy": "expressions/eyes_shy.svg",
+      "eyes_sad": "expressions/eyes_sad.svg",
+      "mouth_idle": "expressions/mouth_idle.svg",
+      "mouth_smile": "expressions/mouth_smile.svg",
+      "mouth_happy": "expressions/mouth_happy.svg",
+      "mouth_confused": "expressions/mouth_confused.svg",
+      "mouth_sleepy": "expressions/mouth_sleepy.svg",
+      "mouth_sad": "expressions/mouth_sad.svg",
+      "blush": "expressions/blush.svg"
+    },
+    "effects": {
+      "sparkle": "effects/sparkle.svg",
+      "thinking_indicator": "effects/thinking_indicator.svg",
+      "focus_ring": "effects/focus_ring.svg",
+      "sleepy_indicator": "effects/sleepy_indicator.svg",
+      "drag_effect": "effects/drag_effect.svg"
+    }
+  },
+  "states": {
+    "idle": {
+      "base": ["shadow", "glow_ring", "body"],
+      "expressions": ["eyes_idle", "mouth_idle"],
+      "effects": []
+    },
+    "happy": {
+      "base": ["shadow", "glow_ring", "body"],
+      "expressions": ["eyes_happy", "mouth_smile", "blush"],
+      "effects": ["sparkle"]
+    },
+    "excited": {
+      "base": ["shadow", "glow_ring", "body"],
+      "expressions": ["eyes_excited", "mouth_happy", "blush"],
+      "effects": ["sparkle"]
+    },
+    "thinking": {
+      "base": ["shadow", "glow_ring", "body"],
+      "expressions": ["eyes_thinking", "mouth_idle"],
+      "effects": ["thinking_indicator"]
+    },
+    "confused": {
+      "base": ["shadow", "glow_ring", "body"],
+      "expressions": ["eyes_confused", "mouth_confused"],
+      "effects": ["thinking_indicator"]
+    },
+    "sleepy": {
+      "base": ["shadow", "body"],
+      "expressions": ["eyes_sleepy", "mouth_sleepy"],
+      "effects": ["sleepy_indicator"]
+    },
+    "focused": {
+      "base": ["shadow", "body"],
+      "expressions": ["eyes_focused", "mouth_idle"],
+      "effects": ["focus_ring"]
+    },
+    "drag": {
+      "base": ["shadow", "glow_ring", "body"],
+      "expressions": ["eyes_drag", "mouth_confused"],
+      "effects": ["drag_effect"]
+    },
+    "shy": {
+      "base": ["shadow", "glow_ring", "body"],
+      "expressions": ["eyes_shy", "mouth_smile", "blush"],
+      "effects": ["sparkle"]
+    },
+    "sad": {
+      "base": ["shadow", "body"],
+      "expressions": ["eyes_sad", "mouth_sad"],
+      "effects": []
+    },
+    "quiet": {
+      "base": ["shadow", "body"],
+      "expressions": ["eyes_focused", "mouth_idle"],
+      "effects": ["focus_ring"]
+    }
+  }
+}

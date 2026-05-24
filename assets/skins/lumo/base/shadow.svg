@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+  <defs>
+    <filter id="shadowBlur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+  </defs>
+  <ellipse cx="80" cy="136" rx="38" ry="8" fill="#061218" opacity="0.28" filter="url(#shadowBlur)"/>
+  <ellipse cx="80" cy="135" rx="28" ry="5" fill="#061218" opacity="0.18" filter="url(#shadowBlur)"/>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+  <!-- Sleepy: heavy upper lids, half-closed, soft -->
+  <!-- Left eye -->
+  <!-- Drooping upper lid covers top half -->
+  <path d="M50 74 Q60 78 70 74" fill="none" stroke="#4a4850" stroke-width="2.8" stroke-linecap="round"/>
+  <!-- Bottom of eye visible below lid -->
+  <path d="M52 74 Q60 78 68 74" fill="none" stroke="#3a3848" stroke-width="2.2" stroke-linecap="round"/>
+  <!-- Dim iris visible underneath -->
+  <ellipse cx="60" cy="77" rx="4" ry="2" fill="#2a2840" opacity="0.35"/>
+  <!-- Very dim catchlight -->
+  <circle cx="59" cy="76.5" r="0.8" fill="white" opacity="0.18"/>
+
+  <!-- Right eye -->
+  <path d="M90 74 Q100 78 110 74" fill="none" stroke="#4a4850" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M92 74 Q100 78 108 74" fill="none" stroke="#3a3848" stroke-width="2.2" stroke-linecap="round"/>
+  <ellipse cx="100" cy="77" rx="4" ry="2" fill="#2a2840" opacity="0.35"/>
+  <circle cx="99" cy="76.5" r="0.8" fill="white" opacity="0.18"/>
+</svg>

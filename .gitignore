@@ -1,0 +1,36 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+
+# Build outputs
+build/
+dist/
+*.spec.bak
+
+# Runtime logs and local debug artifacts
+logs/
+*.log
+_debug/
+backup_*/
+backups/
+.claude/
+HelloQt.spec
+/repair_report.md
+
+# Secrets and local environment files
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Runtime-generated user configuration
+config/settings.json
+config/user_preferences.json
+config/model_settings.json

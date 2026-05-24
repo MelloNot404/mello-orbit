@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+  <defs>
+    <filter id="eyeGlowD" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="1"/>
+    </filter>
+  </defs>
+  <!-- Drag: slightly wider, asymmetric, alert eyes -->
+  <ellipse cx="59" cy="74" rx="6.5" ry="9" fill="#0d1f2d"/>
+  <ellipse cx="59" cy="72" rx="3.2" ry="3.5" fill="#d0fff8" opacity="0.9"/>
+  <circle cx="59" cy="70.5" r="1.6" fill="white" opacity="0.9" filter="url(#eyeGlowD)"/>
+  <ellipse cx="101" cy="74" rx="4.5" ry="7.5" fill="#0d1f2d"/>
+  <ellipse cx="101" cy="72" rx="2.2" ry="2.8" fill="#d0fff8" opacity="0.9"/>
+  <circle cx="101" cy="70.5" r="1.2" fill="white" opacity="0.9" filter="url(#eyeGlowD)"/>
+  <!-- Slightly raised brows -->
+  <path d="M50 63 Q59 60 69 63" fill="none" stroke="#0d1f2d" stroke-width="2" stroke-linecap="round" opacity="0.45"/>
+  <path d="M91 63 Q100 60 110 63" fill="none" stroke="#0d1f2d" stroke-width="2" stroke-linecap="round" opacity="0.45"/>
+</svg>

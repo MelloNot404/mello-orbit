@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+  <defs>
+    <filter id="catchGlowF" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="0.8"/>
+    </filter>
+  </defs>
+  <!-- Focused: alert, slightly narrowed, defined brows -->
+  <!-- Left eye -->
+  <path d="M49 63 Q59 58 69 63" fill="none" stroke="#4a4850" stroke-width="1.6" stroke-linecap="round" opacity="0.42"/>
+  <rect x="51" y="66" width="15" height="14" rx="6.5" ry="6.5" fill="#fcfcfe" opacity="0.88"/>
+  <circle cx="58.5" cy="73" rx="5" ry="5" fill="#1e1c30"/>
+  <circle cx="58.5" cy="73" r="2.2" fill="#0e0c18"/>
+  <ellipse cx="56.5" cy="71" rx="2.4" ry="1.5" fill="white" opacity="0.92" filter="url(#catchGlowF)"/>
+  <circle cx="61" cy="75" r="1.0" fill="white" opacity="0.35"/>
+  <rect x="51" y="66" width="15" height="14" rx="6.5" ry="6.5" fill="none" stroke="#3a3848" stroke-width="1.5" opacity="0.6"/>
+  <path d="M52 70 Q58.5 65 65 70" fill="none" stroke="#3a3848" stroke-width="2.0" stroke-linecap="round" opacity="0.5"/>
+
+  <!-- Right eye -->
+  <path d="M91 63 Q101 58 111 63" fill="none" stroke="#4a4850" stroke-width="1.6" stroke-linecap="round" opacity="0.42"/>
+  <rect x="93" y="66" width="15" height="14" rx="6.5" ry="6.5" fill="#fcfcfe" opacity="0.88"/>
+  <circle cx="100.5" cy="73" rx="5" ry="5" fill="#1e1c30"/>
+  <circle cx="100.5" cy="73" r="2.2" fill="#0e0c18"/>
+  <ellipse cx="98.5" cy="71" rx="2.4" ry="1.5" fill="white" opacity="0.92" filter="url(#catchGlowF)"/>
+  <circle cx="103" cy="75" r="1.0" fill="white" opacity="0.35"/>
+  <rect x="93" y="66" width="15" height="14" rx="6.5" ry="6.5" fill="none" stroke="#3a3848" stroke-width="1.5" opacity="0.6"/>
+  <path d="M94 70 Q100.5 65 107 70" fill="none" stroke="#3a3848" stroke-width="2.0" stroke-linecap="round" opacity="0.5"/>
+</svg>

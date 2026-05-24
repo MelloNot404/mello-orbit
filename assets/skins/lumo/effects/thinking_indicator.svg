@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+  <defs>
+    <filter id="thinkGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="1.8"/>
+    </filter>
+  </defs>
+  <!-- Thinking dots (growing) -->
+  <circle cx="108" cy="44" r="2.5" fill="#8ff0e0" opacity="0.6" filter="url(#thinkGlow)"/>
+  <circle cx="118" cy="38" r="3.2" fill="#8ff0e0" opacity="0.45" filter="url(#thinkGlow)"/>
+  <circle cx="130" cy="30" r="2" fill="#8ff0e0" opacity="0.3" filter="url(#thinkGlow)"/>
+</svg>

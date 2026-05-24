@@ -1,0 +1,4 @@
+{
+  "source": "../assets/dialogue/zh_cn.json",
+  "note": "当前版本运行时读取 assets/dialogue/zh_cn.json；此文件作为配置结构说明。"
+}

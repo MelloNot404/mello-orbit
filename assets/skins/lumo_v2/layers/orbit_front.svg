@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+  <defs>
+    <linearGradient id="orbitFrontGrad" x1="0" y1="0" x2="1" y2="0.55">
+      <stop offset="0%" stop-color="#c0d4d0" stop-opacity="0.06"/>
+      <stop offset="16%" stop-color="#ccdcd8" stop-opacity="0.28"/>
+      <stop offset="40%" stop-color="#d8e8e4" stop-opacity="0.48"/>
+      <stop offset="55%" stop-color="#dcece8" stop-opacity="0.55"/>
+      <stop offset="70%" stop-color="#d8e8e4" stop-opacity="0.42"/>
+      <stop offset="86%" stop-color="#ccdcd8" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#c0d4d0" stop-opacity="0.06"/>
+    </linearGradient>
+    <filter id="orbitFrontGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="2.0"/>
+    </filter>
+  </defs>
+  <ellipse cx="80" cy="70" rx="54" ry="40" fill="none" stroke="url(#orbitFrontGrad)" stroke-width="1.6" transform="rotate(-7 80 70)" filter="url(#orbitFrontGlow)"/>
+  <!-- Lead particle - brighter, larger -->
+  <circle cx="74" cy="28" r="3.0" fill="#e8f4f0" opacity="0.55" filter="url(#orbitFrontGlow)"/>
+  <!-- Secondary trailing particle -->
+  <circle cx="110" cy="98" r="1.8" fill="#dcece8" opacity="0.32" filter="url(#orbitFrontGlow)"/>
+</svg>

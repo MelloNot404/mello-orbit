@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+  <defs>
+    <radialGradient id="specGrad" cx="28%" cy="20%" r="32%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.38"/>
+      <stop offset="30%" stop-color="#ffffff" stop-opacity="0.10"/>
+      <stop offset="65%" stop-color="#ffffff" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="specBlur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3"/>
+    </filter>
+    <filter id="specBlurSmall" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="1.5"/>
+    </filter>
+  </defs>
+  <!-- Diffuse highlight over body -->
+  <ellipse cx="78" cy="68" rx="46" ry="46" fill="url(#specGrad)"/>
+  <!-- Primary specular dot -->
+  <ellipse cx="60" cy="46" rx="10" ry="6.5" fill="white" opacity="0.20" filter="url(#specBlur)"/>
+  <!-- Secondary specular - smaller, offset -->
+  <ellipse cx="54" cy="52" rx="4" ry="2.5" fill="white" opacity="0.10" filter="url(#specBlurSmall)"/>
+  <!-- Bottom bounce light - warm -->
+  <ellipse cx="78" cy="108" rx="24" ry="6" fill="#e8e4e0" opacity="0.07" filter="url(#specBlur)"/>
+</svg>

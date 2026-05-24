@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+  <defs>
+    <filter id="catchGlowH" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="1.2"/>
+    </filter>
+  </defs>
+  <!-- Happy: arched up eyes, joyful squint -->
+  <!-- Left eye -->
+  <path d="M50 68 Q60 62 70 68" fill="none" stroke="#3a3848" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Under-eye happy crease -->
+  <path d="M52 74 Q60 78 68 74" fill="none" stroke="#6a6870" stroke-width="1.0" stroke-linecap="round" opacity="0.3"/>
+  <!-- Iris glow peeking through -->
+  <circle cx="60" cy="72" r="3.5" fill="#2a2840" opacity="0.5"/>
+  <!-- Catchlight on each -->
+  <circle cx="58" cy="70" r="1.4" fill="white" opacity="0.7" filter="url(#catchGlowH)"/>
+  <circle cx="63" cy="72" r="0.8" fill="white" opacity="0.4"/>
+
+  <!-- Right eye -->
+  <path d="M90 68 Q100 62 110 68" fill="none" stroke="#3a3848" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M92 74 Q100 78 108 74" fill="none" stroke="#6a6870" stroke-width="1.0" stroke-linecap="round" opacity="0.3"/>
+  <circle cx="100" cy="72" r="3.5" fill="#2a2840" opacity="0.5"/>
+  <circle cx="98" cy="70" r="1.4" fill="white" opacity="0.7" filter="url(#catchGlowH)"/>
+  <circle cx="103" cy="72" r="0.8" fill="white" opacity="0.4"/>
+
+  <!-- Tiny joy sparkle near right eye -->
+  <circle cx="114" cy="64" r="1.2" fill="white" opacity="0.28" filter="url(#catchGlowH)"/>
+</svg>

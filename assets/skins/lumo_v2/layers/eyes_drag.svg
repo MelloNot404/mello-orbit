@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+  <defs>
+    <filter id="catchGlowD" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="1.0"/>
+    </filter>
+  </defs>
+  <!-- Drag: slightly wider, asymmetric, "oh!" expression -->
+  <!-- Left eye - wide -->
+  <rect x="50" y="64" width="18" height="15" rx="7.5" ry="7.5" fill="#fcfcfe" opacity="0.88"/>
+  <circle cx="59" cy="71.5" r="5.8" fill="#2a2840"/>
+  <circle cx="59" cy="71.5" r="2.5" fill="#0e0c18"/>
+  <ellipse cx="57" cy="69.5" rx="2.4" ry="1.6" fill="white" opacity="0.9" filter="url(#catchGlowD)"/>
+  <circle cx="61.5" cy="73.5" r="1.0" fill="white" opacity="0.4"/>
+  <rect x="50" y="64" width="18" height="15" rx="7.5" ry="7.5" fill="none" stroke="#3a3848" stroke-width="1.4" opacity="0.55"/>
+  <path d="M51 68 Q59 63 67 68" fill="none" stroke="#3a3848" stroke-width="1.8" stroke-linecap="round" opacity="0.42"/>
+
+  <!-- Right eye - slightly smaller, same height -->
+  <rect x="93" y="64" width="16" height="15" rx="7" ry="7" fill="#fcfcfe" opacity="0.85"/>
+  <circle cx="101" cy="71.5" r="5.2" fill="#2a2840"/>
+  <circle cx="101" cy="71.5" r="2.2" fill="#0e0c18"/>
+  <ellipse cx="99" cy="69.5" rx="2.2" ry="1.5" fill="white" opacity="0.88" filter="url(#catchGlowD)"/>
+  <circle cx="103.5" cy="73.5" r="0.9" fill="white" opacity="0.35"/>
+  <rect x="93" y="64" width="16" height="15" rx="7" ry="7" fill="none" stroke="#3a3848" stroke-width="1.4" opacity="0.55"/>
+  <path d="M94 68 Q101 63 108 68" fill="none" stroke="#3a3848" stroke-width="1.8" stroke-linecap="round" opacity="0.42"/>
+
+  <!-- Subtle raised brows for surprise -->
+  <path d="M48 61 Q58 56 68 61" fill="none" stroke="#6a6870" stroke-width="1.2" stroke-linecap="round" opacity="0.25"/>
+  <path d="M92 61 Q101 56 111 61" fill="none" stroke="#6a6870" stroke-width="1.2" stroke-linecap="round" opacity="0.25"/>
+</svg>

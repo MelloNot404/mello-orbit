@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+  <!-- Thinking: one eye looking up-right, brow raised -->
+  <ellipse cx="58" cy="74" rx="5" ry="8" fill="#0d1f2d"/>
+  <ellipse cx="58" cy="70.5" rx="2.8" ry="3" fill="#d0fff8" opacity="0.85"/>
+  <circle cx="58" cy="69" r="1.5" fill="white" opacity="0.9"/>
+  <ellipse cx="96" cy="72" rx="5" ry="8" fill="#0d1f2d"/>
+  <ellipse cx="96" cy="68.5" rx="2.8" ry="3" fill="#d0fff8" opacity="0.85"/>
+  <circle cx="96" cy="67" r="1.5" fill="white" opacity="0.9"/>
+  <!-- Raised brow -->
+  <path d="M51 61 Q57 57 63 61" fill="none" stroke="#0d1f2d" stroke-width="2.5" stroke-linecap="round" opacity="0.5"/>
+</svg>

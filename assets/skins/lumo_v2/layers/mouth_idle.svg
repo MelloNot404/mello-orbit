@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+  <!-- Soft subtle smile - slightly higher, more natural -->
+  <path d="M72 90 Q80 94 88 90" fill="none" stroke="#4a4850" stroke-width="2.4" stroke-linecap="round"/>
+  <!-- Tiny highlight trace -->
+  <path d="M74 89 Q80 92 86 89" fill="none" stroke="#d8d4d0" stroke-width="0.5" stroke-linecap="round" opacity="0.2"/>
+</svg>

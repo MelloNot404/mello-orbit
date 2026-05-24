@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+  <!-- Sleepy open mouth (small O) -->
+  <ellipse cx="80" cy="95" rx="5.5" ry="4.5" fill="#0d1f2d" opacity="0.75"/>
+  <ellipse cx="80" cy="95" rx="4" ry="3" fill="none" stroke="#d0fff8" stroke-width="0.6" opacity="0.2"/>
+</svg>
